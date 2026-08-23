@@ -63,4 +63,4 @@ Todos os direitos sobre "The Last of Us" e seus materiais visuais pertencem à *
 
 ## 👤 Contato
 
-🔗 [LinkedInd](www.linkedin.com/in/felipe-eduardo-0a3747236) - Estudante de Sistemas de Informação - Felipe Eduardo
+🔗 LinkedInd - www.linkedin.com/in/felipe-eduardo-0a3747236 - Estudante de Sistemas de Informação - Felipe Eduardo
